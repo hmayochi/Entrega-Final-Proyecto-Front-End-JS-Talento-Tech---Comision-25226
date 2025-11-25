@@ -1,0 +1,8 @@
+[
+    {"id": "1" , "nombre": "Mustang", "img": "images/auto1.jpg" , "precio": 1000, "descripcion": "descipcion 1"},
+    {"id": "2" , "nombre": "Auto B" , "img": "images/auto2.jpg" , "precio": 1000, "descripcion": "descipcion 2"},
+    {"id": "3" , "nombre": "Mercedes", "img": "images/auto13.jpg" , "precio": 1000, "descripcion": "descipcion 3"},
+    {"id": "4" , "nombre": "Ferrari" , "img": "images/auto4.jpg" , "precio": 1000, "descripcion": "descipcion 4"},
+    {"id": "5" , "nombre": "Audi R8" , "img": "images/auto5.jpg" , "precio": 1000, "descripcion": "descipcion 5"} 
+
+]
